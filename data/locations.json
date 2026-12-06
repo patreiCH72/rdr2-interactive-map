@@ -2480,5 +2480,95 @@
     "y": 5629.1,
     "region": "Ambarino",
     "description": "Hanging from a tree that could be seen from the trail, facing east, that wraps around Coterra Springs."
+  },
+  {
+    "id": "ir-2405",
+    "name": "Dutch — Pipe",
+    "category": "item-request",
+    "x": 3787.2,
+    "y": 4595.3,
+    "region": "West Elizabeth",
+    "description": "Inside Vetter's Echo, lying on a desk.",
+    "tips": "A bear is in the cabin. Enter through the broken back door to get the first shot."
+  },
+  {
+    "id": "ir-2410",
+    "name": "Lenny — Silver Pocket Watch",
+    "category": "item-request",
+    "x": 3784.4,
+    "y": 4587.0,
+    "region": "West Elizabeth",
+    "description": "Inside Vetter's Echo, on a desk.",
+    "tips": "Chapters 2, 3 and 4, after Lenny asks. A bear is in the cabin; the back door is the safer way in."
+  },
+  {
+    "id": "ir-27801",
+    "name": "Tilly — Gold Pendant Necklace",
+    "category": "item-request",
+    "x": 3926.4,
+    "y": 4785.0,
+    "region": "West Elizabeth",
+    "description": "At Hanging Dog Ranch, ground floor, in the cabinet next to the stairs.",
+    "tips": "Any necklace satisfies the request. This is the one marked on the map."
+  },
+  {
+    "id": "ir-2406",
+    "name": "Mary-Beth — Fountain Pen",
+    "category": "item-request",
+    "x": 7183.1,
+    "y": 4455.1,
+    "region": "New Hanover",
+    "description": "Inside Osman Grove, in a nightstand drawer.",
+    "tips": "Chapter 2."
+  },
+  {
+    "id": "ir-2412",
+    "name": "Jack — Penny Dreadful",
+    "category": "item-request",
+    "x": 7188.8,
+    "y": 4452.1,
+    "region": "New Hanover",
+    "description": "Inside Osman Grove, in a drawer. One of five copies; this is the one beside Mary-Beth's fountain pen.",
+    "tips": "Chapter 2, after A Fisher of Men."
+  },
+  {
+    "id": "ir-2408",
+    "name": "Molly — Pocket Mirror",
+    "category": "item-request",
+    "x": 7251.7,
+    "y": 5165.0,
+    "region": "New Hanover",
+    "description": "Inside Martha's Swain, in the bedside drawer in the bedroom.",
+    "tips": "Chapter 3."
+  },
+  {
+    "id": "ir-2409",
+    "name": "Sadie — Harmonica",
+    "category": "item-request",
+    "x": 5656.6,
+    "y": 3895.0,
+    "region": "New Hanover",
+    "description": "At Granger's Hoggery, lying on the shelves.",
+    "tips": "Chapters 3 and 4, after Further Questions of Female Suffrage."
+  },
+  {
+    "id": "ir-2407",
+    "name": "Pearson — Naval Compass",
+    "category": "item-request",
+    "x": 6409.8,
+    "y": 2788.8,
+    "region": "Lemoyne",
+    "description": "In the boathouse on the shore west of Braithwaite Manor.",
+    "tips": "Chapters 2, 3 or 4. Pearson only asks while you play poker with him."
+  },
+  {
+    "id": "ir-2411",
+    "name": "Hosea — The Case of the Shrew in the Fog",
+    "category": "item-request",
+    "x": 7319.3,
+    "y": 3538.2,
+    "region": "Lemoyne",
+    "description": "On a coffee table in the house at Hagen Orchards.",
+    "tips": "Chapters 2, 3 or 4. Pick up The Deceitful German beside Hosea first, then let him see you reading it between 8:00 and 20:00."
   }
 ]

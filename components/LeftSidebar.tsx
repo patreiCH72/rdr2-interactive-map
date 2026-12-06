@@ -157,7 +157,8 @@ export function LeftSidebar() {
                       id === "dinosaur-bone" ||
                       id === "rock-carving" ||
                       id === "point-of-interest" ||
-                      id === "dreamcatcher"
+                      id === "dreamcatcher" ||
+                      id === "item-request"
                     ) {
                       const items = demoLocations
                         .filter((l) => l.category === id)
