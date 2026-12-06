@@ -2,7 +2,7 @@
 
 Werbefreie, login-freie interaktive Karte im Stil von [rdr2map.com](https://rdr2map.com/) — Fan-/Lernprojekt mit Next.js, TypeScript, Tailwind CSS und Leaflet.
 
-**Kein offizielles Rockstar-Produkt.** Logos und Original-Sprites von Rockstar bzw. rdr2map.com sind nicht Teil dieses Repos. Der Code liefert ein Gerüst; aktuell sind **Cigarette Cards** (144, 12 Sets), **Dinosaur Bones** (30), **Rock Carvings** (10), **Points of Interest** (57) und **Dreamcatchers** (20) aus [rdr2map.com](https://rdr2map.com/) als Marker übernommen.
+**Kein offizielles Rockstar-Produkt.** Logos und Original-Sprites von Rockstar bzw. rdr2map.com sind nicht Teil dieses Repos. Der Code liefert ein Gerüst; aktuell sind **Cigarette Cards** (144, 12 Sets), **Dinosaur Bones** (30), **Rock Carvings** (10), **Points of Interest** (57), **Dreamcatchers** (20) und **Item Requests** (9, Fundorte aus dem Lager) aus [rdr2map.com](https://rdr2map.com/) als Marker übernommen.
 
 Repo: https://github.com/patreiCH72/rdr2-interactive-map
 
@@ -81,7 +81,7 @@ Massstab und CRS: `lib/map-scale.ts` (`METERS_PER_UNIT`, `MAP_WIDTH` 9000, `MAP_
 
 ## Locations
 
-Marker: `data/locations.json` — **Cigarette Card** (144), **Dinosaur Bone** (30), **Rock Carving** (10), **Point of Interest** (57) und **Dreamcatcher** (20) von [rdr2map.com](https://rdr2map.com/). Koordinaten wurden von MapGenie-Lat/Lng auf unser Kartenbild (9000×7004) abgebildet.
+Marker: `data/locations.json` — **Cigarette Card** (144), **Dinosaur Bone** (30), **Rock Carving** (10), **Point of Interest** (57), **Dreamcatcher** (20) und **Item Request** (9) von [rdr2map.com](https://rdr2map.com/). Koordinaten wurden von MapGenie-Lat/Lng auf unser Kartenbild (9000×7004) abgebildet.
 
 Kategorien, Farben, Gruppen: `data/categories.ts`
 
